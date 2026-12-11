@@ -1,3 +1,9 @@
+Changelog: 11-12-2026 16:16:38
+
+Fixed. This repository is ps5-suite, and the article names the suite PS5 Bazzite Suite (owner, 11-12-2026: the names
+given when they were created were a mistake). The README's title, the page's title, its description and the article's
+opening carry the names.
+
 Changelog: 06-12-2026 09:15:18
 
 Fixed. The article says "An orange dot as soon as an update is out", where it said a red dot. It says a click on the
@@ -15,7 +21,7 @@ PS5 one.
 
 Changelog: 02-12-2026 22:24:30
 
-Fixed. The README's title names this repository, console-suite, in place of bc250-suite. The README credits the quiz
+Fixed. The README's title names this repository, ps5-suite, in place of bc250-suite. The README credits the quiz
 music to the new PS5 PlayStation Quiz app.
 
 Changelog: 02-12-2026 19:12:38

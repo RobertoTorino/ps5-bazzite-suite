@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
-# console-suite
+# ps5-suite
 
 **Website dedicated to the PlayStation 5 Bazzite Suite.**
 
@@ -14,7 +14,7 @@ The portal's sound on a controller action and PS5 PlayStation Quiz's music were 
 
 ## Disclaimer
 
-The Bazzite Console Suite is an independent community project, not affiliated with or endorsed by AMD, ASRock, the Bazzite /
+The PS5 Bazzite Suite is an independent community project, not affiliated with or endorsed by AMD, ASRock, the Bazzite /
 Universal Blue project, Sony, Microsoft, Valve, or the makers of the emulators and the other programs the apps work
 with. BC-250 is AMD's product name and Bazzite the Universal Blue project's. PlayStation, PS4, PS5, PS3, PS2, PSP, PS
 Vita, PSN, DualSense and Remote Play are Sony's; XBOX, XBOX 360, XBOX Cloud Gaming, Game Pass and Windows are
