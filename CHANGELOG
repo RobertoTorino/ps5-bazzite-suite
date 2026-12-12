@@ -1,3 +1,11 @@
+Changelog: 12-12-2026 13:02:15
+
+Fixed. The Portal Tour's picture is the one the article is built with now. The folder still had an older one.
+
+Changelog: 12-12-2026 12:59:47
+
+Added. Memory Manager's card says that it shows what the board runs, besides setting the VRAM split, GTT and swap and learning from your games.
+
 Changelog: 11-12-2026 16:16:38
 
 Fixed. This repository is ps5-suite, and the article names the suite PS5 Bazzite Suite (owner, 11-12-2026: the names
