@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
-# ps5-suite
+# ps5-bazzite-suite
 
 **Website dedicated to the PlayStation 5 Bazzite Suite.**
 

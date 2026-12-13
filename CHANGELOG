@@ -1,3 +1,7 @@
+Changelog: 13-12-2026 00:06:48
+
+Fixed. The README's title names this repository, ps5-bazzite-suite (owner, 13-12-2026).
+
 Changelog: 12-12-2026 13:02:15
 
 Fixed. The Portal Tour's picture is the one the article is built with now. The folder still had an older one.
@@ -8,7 +12,7 @@ Added. Memory Manager's card says that it shows what the board runs, besides set
 
 Changelog: 11-12-2026 16:16:38
 
-Fixed. This repository is ps5-suite, and the article names the suite PS5 Bazzite Suite (owner, 11-12-2026: the names
+Fixed. This repository is ps5-bazzite-suite, and the article names the suite PS5 Bazzite Suite (owner, 11-12-2026: the names
 given when they were created were a mistake). The README's title, the page's title, its description and the article's
 opening carry the names.
 
@@ -29,7 +33,7 @@ PS5 one.
 
 Changelog: 02-12-2026 22:24:30
 
-Fixed. The README's title names this repository, ps5-suite, in place of bc250-suite. The README credits the quiz
+Fixed. The README's title names this repository, ps5-bazzite-suite, in place of bc250-bazzite-suite. The README credits the quiz
 music to the new PS5 PlayStation Quiz app.
 
 Changelog: 02-12-2026 19:12:38
