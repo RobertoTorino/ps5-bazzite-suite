@@ -1,3 +1,18 @@
+Changelog: 13-12-2026 22:40:00
+
+Changed. The card of CU Unlock is Compute Units now: it shows which compute units run and which are locked. It no
+longer carries the Changes the board tag, as the app only reads (owner, 13-12-2026).
+
+Changelog: 13-12-2026 22:23:26
+
+Changed. The card of Core Unlock is Cores and Threads now: it shows the CPU's cores and threads and tests each core
+under load. It no longer carries the Changes the board tag, as the app unlocks nothing (owner, 13-12-2026).
+
+Changelog: 13-12-2026 13:53:00
+
+Changed. The line of CU Unlock says what the app does on a PS5 now: it shows which compute units run and which are
+locked, and the unlock test is on its way (owner, 13-12-2026).
+
 Changelog: 13-12-2026 00:06:48
 
 Fixed. The README's title names this repository, ps5-bazzite-suite (owner, 13-12-2026).
